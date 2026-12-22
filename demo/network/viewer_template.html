@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combined ODE model network</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+    --hair: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+    --a0: #257de0; --a1: #008a17; --a2: #00b894; --a3: #f2a600; --a4: #6a4ce2; --a5: #f47230; --a6: #ee7fac;
+    --shared: #8c8c8c; --accent: #257de0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .viz-root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+      --hair: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+      --a0: #338ced; --a1: #0aac23; --a2: #00a888; --a3: #d28e05; --a4: #9887ef; --a5: #e76624; --a6: #e24d8b;
+      --shared: #8a8a8a; --accent: #338ced;
+    }
+  }
+  :root[data-theme="dark"] .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+    --hair: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --a0: #338ced; --a1: #0aac23; --a2: #00a888; --a3: #d28e05; --a4: #9887ef; --a5: #e76624; --a6: #e24d8b;
+    --shared: #8a8a8a; --accent: #338ced;
+  }
+  html { height: 100%; }
+  body { margin: 0; min-height: 100%; }
+  body.viz-root { background: var(--page); color: var(--ink);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; display: flex; flex-direction: column; }
+  header { padding: 12px 16px 6px; }
+  h1 { font-size: 18px; margin: 0 0 2px; font-weight: 650; }
+  .sub { color: var(--ink2); margin: 0; max-width: 110ch; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; padding: 8px 16px 10px; }
+  .filters label { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 6px; border-radius: 999px;
+    border: 1px solid var(--axis); background: var(--surface); cursor: pointer; user-select: none; }
+  .chip input { margin: 0; }
+  .sw { width: 14px; height: 14px; display: inline-block; flex: none; }
+  select, input[type=search], button { font: inherit; color: var(--ink); background: var(--surface);
+    border: 1px solid var(--axis); border-radius: 6px; padding: 3px 8px; }
+  button { cursor: pointer; }
+  input[type=search] { width: 220px; }
+  .areas { display: flex; flex-wrap: wrap; gap: 6px; }
+  main { flex: 1 0 620px; height: 620px; display: flex; gap: 10px; padding: 0 16px 10px; }
+  .stage { flex: 1 1 auto; min-width: 0; background: var(--surface); display: flex; flex-direction: column;
+    border: 1px solid var(--ring); border-radius: 8px; overflow: hidden; }
+  .plot { position: relative; flex: 1 1 auto; min-height: 0; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  canvas.dragging { cursor: grabbing; }
+  .key { display: flex; flex-wrap: wrap; gap: 2px 18px; border-top: 1px solid var(--hair); padding: 6px 12px;
+    color: var(--ink2); font-size: 12px; line-height: 1.6; }
+  .key b { color: var(--ink); font-weight: 600; }
+  .key svg { vertical-align: middle; margin-right: 6px; }
+  .count { position: absolute; right: 8px; top: 6px; color: var(--ink2); font-size: 12px; pointer-events: none;
+    background: var(--surface); padding: 1px 6px; border-radius: 4px; }
+  #tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--axis); border-radius: 6px; padding: 6px 9px; font-size: 12.5px; max-width: 320px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18); display: none; z-index: 3; }
+  #tip .t1 { font-weight: 600; }
+  #tip .t2 { color: var(--ink2); }
+  aside { flex: 0 0 360px; background: var(--surface); border: 1px solid var(--ring); border-radius: 8px;
+    padding: 0 14px 12px; overflow: auto; }
+  .tabs { position: sticky; top: 0; z-index: 1; background: var(--surface); display: flex; gap: 6px;
+    padding: 10px 0 8px; margin-bottom: 8px; border-bottom: 1px solid var(--hair); }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 4px; }
+  .ghead { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding: 4px 0; font-weight: 600; }
+  .ghead label, .mrow label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .ghead input, .mrow input { margin: 0; }
+  .cnt { color: var(--ink2); font-weight: 400; font-size: 12px; white-space: nowrap; }
+  .ghead label { min-width: 0; } .mrow .top b { white-space: nowrap; }
+  button.only { margin-left: auto; font-size: 12px; padding: 0 7px; color: var(--ink2); }
+  aside li.mrow:hover { background: var(--page); }
+  .mrow .top { display: flex; align-items: center; gap: 8px; }
+  .mrow .what { color: var(--ink2); font-size: 12.5px; margin: 2px 0 0 20px; overflow-wrap: anywhere; }
+  .mrow.off .top b, .mrow.off .what { opacity: 0.55; }
+  aside h2 { font-size: 15px; margin: 0 0 4px; }
+  aside h3 { font-size: 12px; margin: 14px 0 4px; color: var(--ink2); font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.04em; }
+  aside p { margin: 4px 0; }
+  aside .muted { color: var(--ink2); }
+  aside ul { margin: 4px 0; padding: 0; list-style: none; }
+  aside li { padding: 5px 0; border-top: 1px solid var(--hair); }
+  aside li.link { cursor: pointer; }
+  aside li.link:hover { background: var(--page); }
+  aside code { font: 12px ui-monospace, Consolas, monospace; background: var(--page); padding: 1px 4px;
+    border-radius: 3px; word-break: break-word; }
+  a { color: var(--accent); }
+  .eff { font-weight: 600; white-space: nowrap; }
+  details.table { margin: 0 16px 14px; background: var(--surface); border: 1px solid var(--ring); border-radius: 8px;
+    padding: 8px 12px; }
+  details.table summary { cursor: pointer; font-weight: 600; }
+  .scroll { max-height: 420px; overflow: auto; margin-top: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { text-align: left; padding: 4px 10px 4px 0; border-top: 1px solid var(--hair); vertical-align: top; }
+  th { position: sticky; top: 0; background: var(--surface); color: var(--ink2); font-weight: 600; border-top: 0; }
+  td.num { font-variant-numeric: tabular-nums; }
+  @media (max-width: 900px) { main { flex-direction: column; } aside { flex: 0 0 auto; max-height: 300px; } }
+</style>
+</head>
+<body class="viz-root">
+<header>
+  <h1 id="title">Combined ODE model network</h1>
+  <p class="sub" id="lead"></p>
+</header>
+<div class="filters">
+  <div class="areas" id="areas" role="group" aria-label="Disease areas shown"></div>
+  <label>Connections used by at least
+    <select id="minn" aria-label="Minimum number of models per connection"></select> models</label>
+  <label>Find a node <input type="search" id="find" list="nodelist" placeholder="e.g. IL-10"></label>
+  <datalist id="nodelist"></datalist>
+  <button id="fit" type="button">Fit to window</button>
+  <button id="relayout" type="button">Redo layout</button>
+</div>
+<main>
+  <div class="stage">
+   <div class="plot" id="stage">
+    <canvas id="cv" aria-label="Network diagram. The same connections are listed in the table below."></canvas>
+    <div class="count" id="count"></div>
+    <div id="tip"></div>
+   </div>
+   <div class="key">
+      <div><svg width="34" height="10"><line x1="1" y1="5" x2="26" y2="5" stroke="currentColor" stroke-width="1.6"/><path d="M33 5 L25 1.5 L25 8.5 Z" fill="currentColor"/></svg><b>increases</b> the target</div>
+      <div><svg width="34" height="10"><line x1="1" y1="5" x2="30" y2="5" stroke="currentColor" stroke-width="1.6"/><line x1="31" y1="0.5" x2="31" y2="9.5" stroke="currentColor" stroke-width="2"/></svg><b>decreases</b> the target</div>
+      <div><svg width="34" height="10"><line x1="1" y1="5" x2="26" y2="5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M33 5 L25 1.5 L25 8.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><b>becomes</b> the target</div>
+      <div>Shorter, thicker line = more models use it</div>
+      <div>Larger node = more models contain it</div>
+   </div>
+  </div>
+  <aside>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tabM" aria-controls="models">Models</button>
+      <button type="button" role="tab" id="tabS" aria-controls="panel">Details</button>
+    </div>
+    <div id="models" role="tabpanel" aria-labelledby="tabM"></div>
+    <div id="panel" role="tabpanel" aria-labelledby="tabS" aria-live="polite"></div>
+  </aside>
+</main>
+<details class="table" id="tablebox">
+  <summary id="tablesum">Table of the connections shown</summary>
+  <div class="scroll"><table id="table"></table></div>
+</details>
+
+<script>
+"use strict";
+const DATA = /*DATA*/null;
+
+// ---------------------------------------------------------------- data
+const A = DATA.areas, P = DATA.papers, N = DATA.nodes, E = DATA.edges;
+const SIGN = { "+": "increases", "-": "decreases", "flow": "becomes" };
+const MARK = { "+": "+", "-": "\u2212", "flow": "\u2192" };
+const restLength = n => 38 + 118 / Math.pow(n, 1.25);      // 1 model: 156 px, 2: 88, 3: 68, 5: 54, 9: 46
+// state.papers: the models whose connections are drawn (set by the disease-area and model filters)
+const state = { papers: new Set(P.map((p, i) => i)), areasOn: new Set(), minN: 1, hover: null, hoverPaper: null,
+                sel: null, moved: false, tab: "models" };
+const view = { x: 0, y: 0, k: 1 };
+N.forEach((n, i) => { n.i = i; n.x = 0; n.y = 0; n.vx = 0; n.vy = 0; n.on = false; n.deg = 0; n.np = 0; });
+P.forEach((p, i) => { p.i = i; p.ne = 0; p.nshared = 0; });
+E.forEach((e, i) => { e.i = i; e.on = false; e.nv = 0; e.items.forEach(it => it.paper = P[it.p]);
+  new Set(e.items.map(it => it.p)).forEach(pi => { P[pi].ne++; if (e.n > 1) P[pi].nshared++; }); });
+
+// Parallel edges between the same two nodes are bowed apart.
+(function setCurves() {
+  const pairs = new Map();
+  E.forEach(e => { if (e.s === e.t) return; const k = Math.min(e.s, e.t) + ":" + Math.max(e.s, e.t);
+    (pairs.get(k) || pairs.set(k, []).get(k)).push(e); });
+  pairs.forEach(list => list.forEach((e, j) => {
+    const off = (j - (list.length - 1) / 2) * 16;
+    e.bow = (e.s < e.t ? 1 : -1) * off + (list.length === 1 ? 0 : 0);
+  }));
+  E.forEach(e => { if (e.s === e.t) e.bow = 0; });
+})();
+
+function paperOn(p) { return state.papers.has(p.i); }
+
+function applyFilters() {
+  state.areasOn = new Set(P.filter(paperOn).map(p => p.area));
+  N.forEach(n => { n.on = false; n.deg = 0; n.np = n.papers.filter(pi => paperOn(P[pi])).length; });
+  E.forEach(e => {
+    const groups = new Set();
+    e.vis = e.items.filter(it => paperOn(it.paper));
+    e.vis.forEach(it => groups.add(it.paper.group));
+    e.nv = groups.size;
+    e.on = e.nv >= state.minN && e.nv > 0;
+    if (e.on) { N[e.s].on = true; N[e.t].on = true; N[e.s].deg++; if (e.t !== e.s) N[e.t].deg++; }
+  });
+  const degs = N.filter(n => n.on).map(n => n.deg).sort((a, b) => b - a);
+  state.labelDeg = degs.length ? Math.max(3, degs[Math.min(degs.length - 1, Math.floor(degs.length * 0.12))]) : 3;
+  const ne = E.filter(e => e.on).length, nn = N.filter(n => n.on).length;
+  const np = P.filter(paperOn).length;
+  state.ne = ne;
+  document.getElementById("count").textContent = nn + " nodes \u00b7 " + ne + " connections \u00b7 " + np + (np === 1 ? " model" : " models");
+  document.getElementById("tablesum").textContent = "Table of the " + ne + " connections shown";
+  if (document.getElementById("tablebox").open) buildTable();
+  if (state.sel && ((state.sel.type === "node" && !N[state.sel.i].on) || (state.sel.type === "edge" && !E[state.sel.i].on)))
+    state.sel = null;
+  syncModels(); renderPanel();
+}
+
+// ---------------------------------------------------------------- layout (force-directed)
+let alpha = 0, raf = 0;
+function seed() {
+  // Start each disease area in its own sector so clusters untangle quickly.
+  N.forEach(n => {
+    let x = 0, y = 0;
+    n.areas.forEach(a => { const ang = 2 * Math.PI * a / A.length; x += Math.cos(ang); y += Math.sin(ang); });
+    const r = n.areas.length === 1 ? 420 : 160;
+    n.x = x / n.areas.length * r + (Math.random() - 0.5) * 160;
+    n.y = y / n.areas.length * r + (Math.random() - 0.5) * 160;
+    n.vx = n.vy = 0; n.pin = false;
+  });
+}
+function tick() {
+  const act = N.filter(n => n.on), links = E.filter(e => e.on && e.s !== e.t);
+  for (const e of links) {
+    const a = N[e.s], b = N[e.t];
+    let dx = b.x + b.vx - a.x - a.vx, dy = b.y + b.vy - a.y - a.vy;
+    const d = Math.hypot(dx, dy) || 1e-6;
+    const k = (d - restLength(e.nv)) / d * alpha * Math.min(1, (0.5 + 0.5 * (e.nv - 1)) / Math.sqrt(Math.min(a.deg, b.deg)));
+    dx *= k; dy *= k;
+    const wb = a.deg / (a.deg + b.deg);                  // the better-connected node moves less
+    if (!b.pin) { b.vx -= dx * wb; b.vy -= dy * wb; }
+    if (!a.pin) { a.vx += dx * (1 - wb); a.vy += dy * (1 - wb); }
+  }
+  for (let i = 0; i < act.length; i++) {
+    const a = act[i];
+    for (let j = i + 1; j < act.length; j++) {
+      const b = act[j];
+      let dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy;
+      if (d2 > 490000) continue;
+      if (d2 < 36) { dx = (Math.random() - 0.5) * 6; dy = (Math.random() - 0.5) * 6; d2 = 36; }
+      const f = 420 * (1 + Math.sqrt(a.deg * b.deg) / 18) * alpha / d2;
+      a.vx -= dx * f; a.vy -= dy * f; b.vx += dx * f; b.vy += dy * f;
+    }
+    a.vx -= a.x * 0.006 * alpha; a.vy -= a.y * 0.006 * alpha;
+  }
+  for (const n of act) {
+    if (n.pin) { n.vx = n.vy = 0; continue; }
+    n.vx *= 0.58; n.vy *= 0.58; n.x += n.vx; n.y += n.vy;
+  }
+  alpha += (0 - alpha) * 0.0228;
+}
+function settle(ticks) { alpha = 1; for (let i = 0; i < ticks; i++) tick(); alpha = 0; }
+function reheat(a) { alpha = Math.max(alpha, a); if (!raf) raf = requestAnimationFrame(loop); }
+function loop() {
+  raf = 0;
+  if (alpha > 0.004 || state.drag) { tick(); if (alpha <= 0.004 && state.drag) alpha = 0.05; draw(); raf = requestAnimationFrame(loop); }
+  else { alpha = 0; draw(); }
+}
+
+// ---------------------------------------------------------------- drawing
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d"), stage = document.getElementById("stage");
+let W = 0, H = 0, css = {};
+function readCss() {
+  const s = getComputedStyle(document.body), g = k => s.getPropertyValue(k).trim();
+  css = { surface: g("--surface"), ink: g("--ink"), ink2: g("--ink2"), shared: g("--shared"), accent: g("--accent"),
+          area: A.map((a, i) => g("--a" + i)) };
+}
+function resize() {
+  const r = stage.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  W = Math.max(200, r.width); H = Math.max(200, r.height);
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (!state.moved) fit(null); else draw();
+}
+const sx = x => x * view.k + view.x, sy = y => y * view.k + view.y;
+const SHAPES = ["hexagon", "square", "triangle", "diamond", "plus", "bar", "vee"];   // by area; shared = circle
+function shapePoints(shape, r) {
+  const ring = (n, rad, a0) => Array.from({ length: n }, (_, i) => [rad * Math.cos(a0 + 2 * Math.PI * i / n), rad * Math.sin(a0 + 2 * Math.PI * i / n)]);
+  switch (shape) {
+    case "hexagon": return ring(6, 1.1 * r, 0);
+    case "square": return ring(4, 1.25 * r, Math.PI / 4);
+    case "diamond": return ring(4, 1.3 * r, 0);
+    case "triangle": return ring(3, 1.45 * r, -Math.PI / 2).map(([x, y]) => [x, y + 0.2 * r]);
+    case "vee": return ring(3, 1.45 * r, Math.PI / 2).map(([x, y]) => [x, y - 0.2 * r]);
+    case "bar": return [[-1.45 * r, -0.62 * r], [1.45 * r, -0.62 * r], [1.45 * r, 0.62 * r], [-1.45 * r, 0.62 * r]];
+    case "plus": { const a = 0.45 * r, b = 1.25 * r;
+      return [[-a, -b], [a, -b], [a, -a], [b, -a], [b, a], [a, a], [a, b], [-a, b], [-a, a], [-b, a], [-b, -a], [-a, -a]]; }
+    default: return null;
+  }
+}
+const shapeOf = n => n.areas.length === 1 ? SHAPES[n.areas[0]] : "circle";
+function tracePath(c, shape, x, y, r) {
+  const pts = shapePoints(shape, r);
+  c.beginPath();
+  if (!pts) { c.arc(x, y, r, 0, Math.PI * 2); return; }
+  pts.forEach(([px, py], i) => i ? c.lineTo(x + px, y + py) : c.moveTo(x + px, y + py));
+  c.closePath();
+}
+function swatch(shape, colorVar) {
+  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", "-8 -8 16 16"); svg.setAttribute("class", "sw"); svg.setAttribute("aria-hidden", "true");
+  const pts = shapePoints(shape, 5), el = document.createElementNS(NS, pts ? "polygon" : "circle");
+  if (pts) el.setAttribute("points", pts.map(q => q.join(",")).join(" ")); else el.setAttribute("r", "5");
+  el.setAttribute("fill", "var(" + colorVar + ")"); svg.append(el); return svg;
+}
+const zs = () => Math.max(0.62, Math.min(1.7, 0.62 * Math.sqrt(view.k / (state.fitK || view.k))));
+const radius = n => (3.5 + 2.6 * Math.sqrt(n.np)) * zs();
+const nodeColor = n => n.areas.length === 1 ? css.area[n.areas[0]] : css.shared;
+function fit(only) {
+  const act = N.filter(n => n.on && (!only || only.has(n.i)));
+  if (!act.length) return;
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  act.forEach(n => { x0 = Math.min(x0, n.x); x1 = Math.max(x1, n.x); y0 = Math.min(y0, n.y); y1 = Math.max(y1, n.y); });
+  const k = Math.min((W - 150) / Math.max(1, x1 - x0), (H - 70) / Math.max(1, y1 - y0), only ? 3 * (state.fitK || 1) : 2.2);
+  view.k = k; view.x = W / 2 - k * (x0 + x1) / 2; view.y = H / 2 - k * (y0 + y1) / 2;
+  if (!only) state.fitK = k;
+  draw();
+}
+function edgeGeom(e) {
+  const a = N[e.s], b = N[e.t];
+  const ax = sx(a.x), ay = sy(a.y), bx = sx(b.x), by = sy(b.y);
+  if (e.s === e.t) { const q = 7 * zs(), o = (radius(a) + q * 0.55) * 0.7071; return { loop: true, cx: ax + o, cy: ay - o, r: q }; }
+  const dx = bx - ax, dy = by - ay, d = Math.hypot(dx, dy) || 1e-6;
+  const bow = e.bow * Math.min(1, d / 60);
+  const mx = (ax + bx) / 2 - dy / d * bow * 2, my = (ay + by) / 2 + dx / d * bow * 2;      // control point
+  let ux = bx - mx, uy = by - my; const ul = Math.hypot(ux, uy) || 1e-6; ux /= ul; uy /= ul;
+  const rb = radius(b) + 2.5;
+  return { ax, ay, mx, my, ex: bx - ux * rb, ey: by - uy * rb, ux, uy, d };
+}
+function strokeEdge(e, g, strong) {
+  const w = Math.min(5, 0.9 + 0.75 * (e.nv - 1)) * zs();
+  ctx.lineWidth = strong ? w + 0.6 : w;
+  ctx.setLineDash(e.sign === "flow" ? [5, 4] : []);
+  ctx.beginPath();
+  if (g.loop) { ctx.arc(g.cx, g.cy, g.r, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]); return; }
+  ctx.moveTo(g.ax, g.ay); ctx.quadraticCurveTo(g.mx, g.my, g.ex, g.ey); ctx.stroke();
+  ctx.setLineDash([]);
+  if (g.d < 30 && !strong) return;                       // too short on screen for an end mark
+  const s = (2.6 + w * 1.25) * (strong ? 1.25 : 1), px = -g.uy, py = g.ux;
+  ctx.beginPath();
+  if (e.sign === "-") {
+    ctx.lineWidth = Math.max(1.6, w);
+    ctx.moveTo(g.ex + px * s, g.ey + py * s); ctx.lineTo(g.ex - px * s, g.ey - py * s); ctx.stroke();
+  } else {
+    const bx = g.ex - g.ux * s * 1.9, by = g.ey - g.uy * s * 1.9;
+    ctx.moveTo(bx + px * s * 0.8, by + py * s * 0.8); ctx.lineTo(g.ex, g.ey); ctx.lineTo(bx - px * s * 0.8, by - py * s * 0.8);
+    if (e.sign === "+") { ctx.closePath(); ctx.fillStyle = ctx.strokeStyle; ctx.fill(); }
+    else { ctx.lineWidth = 1.3; ctx.stroke(); }
+  }
+}
+function focusSet() {
+  const nodes = new Set(), edges = new Set();
+  if (state.hoverPaper != null && state.papers.has(state.hoverPaper)) {
+    E.forEach(e => { if (e.on && e.vis.some(it => it.p === state.hoverPaper)) { edges.add(e.i); nodes.add(e.s); nodes.add(e.t); } });
+    return { nodes, edges };
+  }
+  const f = state.hover || state.sel;
+  if (!f) return null;
+  if (f.type === "node") {
+    nodes.add(f.i);
+    E.forEach(e => { if (e.on && (e.s === f.i || e.t === f.i)) { edges.add(e.i); nodes.add(e.s); nodes.add(e.t); } });
+  } else { const e = E[f.i]; edges.add(e.i); nodes.add(e.s); nodes.add(e.t); }
+  return { nodes, edges };
+}
+let boxes = [];
+function label(text, x, y, bold, size, force, off) {
+  ctx.font = (bold ? "600 " : "") + size + "px system-ui, -apple-system, 'Segoe UI', sans-serif";
+  const w = ctx.measureText(text).width;
+  let x0 = ctx.textAlign === "center" ? x - w / 2 : x + off;
+  if (ctx.textAlign !== "center" && x0 + w > W - 4) {          // no room on the right: try the left, else leave it out
+    x0 = x - off - w;
+    if (x0 < 4) { if (!force) return false; x0 = Math.max(4, W - 4 - w); }
+  }
+  const box = [x0 - 3, y - size * 0.62, x0 + w + 3, y + size * 0.62];
+  if (!force && boxes.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) return false;
+  boxes.push(box);
+  ctx.lineWidth = 3; ctx.strokeStyle = css.surface; ctx.lineJoin = "round";
+  const tx = ctx.textAlign === "center" ? x : x0;
+  ctx.strokeText(text, tx, y); ctx.fillStyle = bold ? css.ink : css.ink2; ctx.fillText(text, tx, y);
+  return true;
+}
+function draw() {
+  if (!css.ink) return;
+  ctx.clearRect(0, 0, W, H);
+  const foc = focusSet();
+  // connections
+  ctx.lineCap = "round";
+  const late = [], base = state.ne < 150 ? 0.42 : state.ne < 400 ? 0.26 : 0.14;   // fewer lines are drawn darker
+  for (const e of E) {
+    if (!e.on) continue;
+    if (foc && foc.edges.has(e.i)) { late.push(e); continue; }
+    ctx.globalAlpha = foc ? 0.07 : Math.min(0.9, base + 0.13 * e.nv);
+    ctx.strokeStyle = css.ink2;
+    strokeEdge(e, edgeGeom(e), false);
+  }
+  ctx.globalAlpha = 1;
+  for (const e of late) { ctx.strokeStyle = css.ink; strokeEdge(e, edgeGeom(e), true); }
+  // nodes
+  for (const n of N) {
+    if (!n.on) continue;
+    const x = sx(n.x), y = sy(n.y), r = radius(n);
+    if (x < -40 || y < -40 || x > W + 40 || y > H + 40) continue;
+    ctx.globalAlpha = foc && !foc.nodes.has(n.i) ? 0.16 : 1;
+    tracePath(ctx, shapeOf(n), x, y, r);
+    ctx.fillStyle = nodeColor(n); ctx.fill();
+    ctx.lineWidth = 1.5; ctx.lineJoin = "round"; ctx.strokeStyle = css.surface; ctx.stroke();
+    const f = state.sel && state.sel.type === "node" && state.sel.i === n.i;
+    if (f) { ctx.beginPath(); ctx.arc(x, y, r * 1.5 + 3, 0, Math.PI * 2); ctx.lineWidth = 2; ctx.strokeStyle = css.ink; ctx.stroke(); }
+  }
+  ctx.globalAlpha = 1;
+  // names: disease areas first, then the focused node, then nodes by number of connections;
+  // a name is skipped when it would overlap one already drawn (zoom in to see more)
+  boxes = [];
+  ctx.textBaseline = "middle";
+  if (!foc && view.k < 2.2 * (state.fitK || view.k)) {
+    ctx.textAlign = "center";
+    A.forEach((a, i) => {
+      if (!state.areasOn.has(i)) return;
+      let x = 0, y = 0, c = 0;
+      N.forEach(n => { if (n.on && n.areas.length === 1 && n.areas[0] === i) { x += n.x; y += n.y; c++; } });
+      if (c < 3) return;
+      for (let step = 0; step < 4; step++) if (label(a.short, sx(x / c), sy(y / c) + step * 17, true, 14, step === 3)) break;
+    });
+  }
+  ctx.textAlign = "left";
+  const f = state.hover || state.sel, mainI = f && f.type === "node" ? f.i : -1;
+  const order = N.filter(n => n.on && (!foc || foc.nodes.has(n.i))).sort((a, b) => (b.i === mainI) - (a.i === mainI) || b.deg - a.deg);
+  let room = foc ? Infinity : Math.round(34 * Math.pow(Math.max(1, view.k / (state.fitK || view.k)), 2.2));
+  for (const n of order) {
+    if (room <= 0) break;
+    const x = sx(n.x), y = sy(n.y);
+    if (x < 0 || y < 0 || x > W || y > H) continue;
+    const main = n.i === mainI;
+    if (label(n.label, x, y, main, main ? 12.5 : 11, main, radius(n) * 1.3 + 4)) room--;
+  }
+}
+
+// ---------------------------------------------------------------- pointer
+const tip = document.getElementById("tip");
+function pick(px, py) {
+  let best = null, bd = Infinity;
+  for (const n of N) {
+    if (!n.on) continue;
+    const d = Math.hypot(sx(n.x) - px, sy(n.y) - py) - radius(n);
+    if (d < 7 && d < bd) { bd = d; best = { type: "node", i: n.i }; }
+  }
+  if (best) return best;
+  bd = 6;
+  for (const e of E) {
+    if (!e.on) continue;
+    const g = edgeGeom(e);
+    let d;
+    if (g.loop) d = Math.abs(Math.hypot(px - g.cx, py - g.cy) - g.r);
+    else {
+      d = Infinity; let qx = g.ax, qy = g.ay;
+      for (let s = 1; s <= 10; s++) {
+        const t = s / 10, u = 1 - t;
+        const x = u * u * g.ax + 2 * u * t * g.mx + t * t * g.ex, y = u * u * g.ay + 2 * u * t * g.my + t * t * g.ey;
+        const vx = x - qx, vy = y - qy, l2 = vx * vx + vy * vy || 1e-6;
+        const w = Math.max(0, Math.min(1, ((px - qx) * vx + (py - qy) * vy) / l2));
+        d = Math.min(d, Math.hypot(px - qx - w * vx, py - qy - w * vy));
+        qx = x; qy = y;
+      }
+    }
+    if (d < bd) { bd = d; best = { type: "edge", i: e.i }; }
+  }
+  return best;
+}
+function el(tag, cls, text) { const x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
+function paperNames(e) { return [...new Set(e.vis.map(it => it.paper.short))]; }
+function showTip(h, px, py) {
+  tip.replaceChildren();
+  if (h.type === "node") {
+    const n = N[h.i];
+    tip.append(el("div", "t1", n.label),
+               el("div", "t2", n.kind + " \u00b7 in " + n.np + (n.np === 1 ? " model" : " models") + " \u00b7 " + n.deg + " connections"),
+               el("div", "t2", n.areas.filter(a => state.areasOn.has(a)).map(a => A[a].title).join("; ")));
+  } else {
+    const e = E[h.i];
+    tip.append(el("div", "t1", N[e.s].label + "  " + MARK[e.sign] + "  " + N[e.t].label),
+               el("div", "t2", SIGN[e.sign] + " (" + e.rel.join(", ") + ") \u00b7 " + e.nv + (e.nv === 1 ? " model" : " models")),
+               el("div", "t2", paperNames(e).join(", ")));
+  }
+  tip.style.display = "block";
+  const r = tip.getBoundingClientRect();
+  tip.style.left = Math.max(4, Math.min(W - r.width - 4, px + 14)) + "px";
+  tip.style.top = Math.max(4, Math.min(H - r.height - 4, py + 14)) + "px";
+}
+function local(ev) { const r = cv.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; }
+let down = null;
+cv.addEventListener("pointerdown", ev => {
+  const [px, py] = local(ev), h = pick(px, py);
+  down = { px, py, moved: false, h, vx: view.x, vy: view.y };
+  if (h && h.type === "node") state.drag = N[h.i];
+  cv.setPointerCapture(ev.pointerId); cv.classList.add("dragging");
+});
+cv.addEventListener("pointermove", ev => {
+  const [px, py] = local(ev);
+  if (down) {
+    if (Math.hypot(px - down.px, py - down.py) > 3) down.moved = true;
+    if (state.drag) { if (down.moved) { state.drag.pin = true; state.drag.x = (px - view.x) / view.k; state.drag.y = (py - view.y) / view.k; reheat(0.25); } }
+    else if (down.moved) { state.moved = true; view.x = down.vx + px - down.px; view.y = down.vy + py - down.py; draw(); }
+    tip.style.display = "none";
+    return;
+  }
+  const h = pick(px, py);
+  const same = (h && state.hover && h.type === state.hover.type && h.i === state.hover.i) || (!h && !state.hover);
+  state.hover = h;
+  if (h) showTip(h, px, py); else tip.style.display = "none";
+  if (!same) draw();
+});
+cv.addEventListener("pointerup", ev => {
+  if (down && !down.moved) { state.sel = down.h; if (down.h) setTab("sel"); renderPanel(); }
+  state.drag = null; down = null; cv.classList.remove("dragging"); draw();
+});
+cv.addEventListener("pointerleave", () => { if (!down) { state.hover = null; tip.style.display = "none"; draw(); } });
+cv.addEventListener("wheel", ev => {
+  ev.preventDefault();
+  const [px, py] = local(ev), f = Math.exp(-ev.deltaY * 0.0015), k = Math.max(0.08, Math.min(8, view.k * f));
+  view.x = px - (px - view.x) * k / view.k; view.y = py - (py - view.y) * k / view.k; view.k = k; state.moved = true; draw();
+}, { passive: false });
+
+// ---------------------------------------------------------------- side panel
+const panel = document.getElementById("panel"), modelsBox = document.getElementById("models");
+const tabM = document.getElementById("tabM"), tabS = document.getElementById("tabS");
+function setTab(t) {
+  state.tab = t; modelsBox.hidden = t !== "models"; panel.hidden = t !== "sel";
+  tabM.setAttribute("aria-selected", String(t === "models")); tabS.setAttribute("aria-selected", String(t === "sel"));
+}
+tabM.addEventListener("click", () => setTab("models")); tabS.addEventListener("click", () => setTab("sel"));
+
+// Model filter: one group per disease area, one row per model. The area chips above the plot drive the same set.
+const ui = { rows: [], groups: [], sum: null };
+function button(text, cls, fn) { const b = el("button", cls, text); b.type = "button"; b.addEventListener("click", fn); return b; }
+function setPapers(list, on) { list.forEach(i => on ? state.papers.add(i) : state.papers.delete(i)); refresh(true); }
+function onlyPapers(list) { state.papers = new Set(list); refresh(true); }
+function plural(k, word) { return k + " " + word + (k === 1 ? "" : "s"); }
+function buildModels() {
+  const bar = el("div", "bar");
+  bar.append(button("All", null, () => onlyPapers(P.map(p => p.i))), button("None", null, () => onlyPapers([])));
+  const carded = P.filter(p => p.cards.length).map(p => p.i);
+  if (carded.length && carded.length < P.length)
+    bar.append(button("Model database only (" + carded.length + ")", null, () => onlyPapers(carded)));
+  ui.sum = el("span", "cnt");
+  bar.append(ui.sum);
+  modelsBox.append(el("p", "muted", "Tick a disease area or single models to choose whose connections are drawn. \u201conly\u201d shows one on its own. Point at a model to highlight its part of the network."), bar);
+  A.forEach((a, ai) => {
+    const list = P.filter(p => p.area === ai).map(p => p.i);
+    if (!list.length) return;
+    const group = { list, cbs: [] };
+    const tick = () => { const cb = el("input"); cb.type = "checkbox"; cb.addEventListener("change", () => setPapers(list, cb.checked)); group.cbs.push(cb); return cb; };
+    // chip above the plot (also the colour and shape legend)
+    const chip = el("label", "chip"); chip.title = a.title;
+    chip.append(tick(), swatch(SHAPES[ai], "--a" + ai), document.createTextNode(a.short));
+    document.getElementById("areas").append(chip);
+    // group in the Models tab
+    const head = el("div", "ghead"), lab = el("label");
+    lab.append(tick(), swatch(SHAPES[ai], "--a" + ai), document.createTextNode(a.title));
+    head.append(lab, el("span", "cnt", plural(list.length, "model")), button("only", "only", () => onlyPapers(list)));
+    const ul = el("ul");
+    list.forEach(i => {
+      const p = P[i], li = el("li", "mrow"), top = el("div", "top"), l2 = el("label"), cb = el("input");
+      cb.type = "checkbox"; cb.addEventListener("change", () => setPapers([i], cb.checked));
+      l2.append(cb, el("b", null, p.short));
+      top.append(l2, button("only", "only", () => onlyPapers([i])));
+      const what = el("div", "what"), link = el("a", null, p.doi);
+      link.href = "https://doi.org/" + p.doi; link.target = "_blank"; link.rel = "noopener"; link.title = p.title;
+      what.append(document.createTextNode(p.name + " \u00b7 "), link);
+      li.append(top, what, el("div", "what", plural(p.ne, "connection") + ", " + p.nshared + " also in another model"));
+      if (p.cards.length) li.append(el("div", "what", (p.cards.length === 1 ? "Model card: " : "Model cards: ") + p.cards.join(", ")));
+      if (p.coverage !== "complete") li.append(el("div", "what", "Connections read: " + p.coverage));
+      li.addEventListener("pointerenter", () => { state.hoverPaper = i; draw(); });
+      li.addEventListener("pointerleave", () => { state.hoverPaper = null; draw(); });
+      ui.rows.push({ i, cb, li }); ul.append(li);
+    });
+    ui.groups.push(group);
+    modelsBox.append(head, ul);
+  });
+}
+function syncModels() {
+  if (!ui.sum) return;
+  ui.rows.forEach(r => { r.cb.checked = state.papers.has(r.i); r.li.classList.toggle("off", !r.cb.checked); });
+  ui.groups.forEach(g => { const k = g.list.filter(i => state.papers.has(i)).length;
+    g.cbs.forEach(cb => { cb.checked = k === g.list.length; cb.indeterminate = k > 0 && k < g.list.length; }); });
+  ui.sum.textContent = state.papers.size + " of " + P.length + " models shown";
+}
+function doiLink(p) { const a = el("a", null, p.short); a.href = "https://doi.org/" + p.doi; a.target = "_blank"; a.rel = "noopener"; a.title = p.title; return a; }
+function select(sel, centre) {
+  state.sel = sel; if (sel) setTab("sel"); renderPanel();
+  if (centre && sel && sel.type === "node") { state.moved = true; fit(focusSet().nodes); }
+  draw();
+}
+function edgeRow(e, other) {
+  const li = el("li", "link");
+  li.append(el("span", "eff", MARK[e.sign] + " "), document.createTextNode(other + "  "),
+            el("span", "muted", "(" + e.rel.join(", ") + "; " + e.nv + (e.nv === 1 ? " model: " : " models: ") + paperNames(e).join(", ") + ")"));
+  li.tabIndex = 0;
+  li.addEventListener("click", () => select({ type: "edge", i: e.i }));
+  li.addEventListener("keydown", ev => { if (ev.key === "Enter") select({ type: "edge", i: e.i }); });
+  return li;
+}
+function renderPanel() {
+  panel.replaceChildren();
+  const s = state.sel;
+  if (!s) {
+    panel.append(el("h2", null, "How to read this"),
+      el("p", null, "Each mark is a species of at least one model: a cell population, mediator, hormone, intracellular species, tissue or physiological quantity, drug or signal. Each line is a connection that a model encodes as a term of its equations."),
+      el("p", null, "A line is shorter and thicker the more models encode the same connection, so species that many models link the same way pull together into clusters. Colour and shape give the disease area whose models contain the node; grey circles belong to more than one area."),
+      el("p", null, "Hover for a summary. Click a node or a line to list the papers and the model terms behind it. Drag a node to move it (it stays where you put it until you press Redo layout), drag the background to pan, scroll to zoom."),
+      el("p", "muted", "Nothing is selected. The Models tab chooses the disease areas and models that are drawn."));
+    if (DATA.excluded.length) {
+      panel.append(el("h3", null, "Left out (not ODE models)"));
+      const ul2 = el("ul");
+      DATA.excluded.forEach(x => { const li = el("li"); li.append(document.createTextNode(x.short + " "), el("span", "muted", x.why)); ul2.append(li); });
+      panel.append(ul2);
+    }
+    return;
+  }
+  const back = el("button", null, "Clear selection"); back.type = "button"; back.addEventListener("click", () => select(null));
+  panel.append(back);
+  if (s.type === "node") {
+    const n = N[s.i];
+    panel.append(el("h2", null, n.label),
+      el("p", "muted", n.kind + " \u00b7 " + n.areas.map(a => A[a].title).join("; ")));
+    panel.append(el("h3", null, "In " + n.np + (n.np === 1 ? " model" : " models")));
+    const ul = el("ul");
+    n.papers.filter(pi => paperOn(P[pi])).forEach(pi => { const li = el("li"); li.append(doiLink(P[pi])); const sym = n.symbols.find(x => x.endsWith("(" + P[pi].short + ")")); if (sym) li.append(el("span", "muted", "  as "), el("code", null, sym.slice(0, sym.lastIndexOf(" (")))); ul.append(li); });
+    panel.append(ul);
+    const out = E.filter(e => e.on && e.s === n.i).sort((a, b) => b.nv - a.nv), inc = E.filter(e => e.on && e.t === n.i && e.s !== n.i).sort((a, b) => b.nv - a.nv);
+    panel.append(el("h3", null, "Acts on (" + out.length + ")"));
+    const u1 = el("ul"); out.forEach(e => u1.append(edgeRow(e, N[e.t].label))); panel.append(u1);
+    panel.append(el("h3", null, "Acted on by (" + inc.length + ")"));
+    const u2 = el("ul"); inc.forEach(e => u2.append(edgeRow(e, N[e.s].label))); panel.append(u2);
+  } else {
+    const e = E[s.i];
+    const h = el("h2");
+    const a = el("a", null, N[e.s].label), b = el("a", null, N[e.t].label);
+    a.href = b.href = "#"; a.addEventListener("click", ev => { ev.preventDefault(); select({ type: "node", i: e.s }); });
+    b.addEventListener("click", ev => { ev.preventDefault(); select({ type: "node", i: e.t }); });
+    h.append(a, document.createTextNode("  " + MARK[e.sign] + "  "), b);
+    panel.append(h, el("p", "muted", "The source " + SIGN[e.sign] + " the target \u00b7 encoded by " + e.nv + (e.nv === 1 ? " model" : " models")));
+    panel.append(el("h3", null, "Where it is written"));
+    const ul = el("ul");
+    e.vis.forEach(it => {
+      const li = el("li");
+      const head = el("div"); head.append(doiLink(it.paper), el("span", "muted", "  " + it.paper.doi + " \u00b7 " + it.rel));
+      li.append(head, el("div", null, it.detail));
+      if (it.term) { const d = el("div"); d.append(el("code", null, it.term)); li.append(d); }
+      li.append(el("div", "muted", it.where + " \u00b7 " + it.basis));
+      ul.append(li);
+    });
+    panel.append(ul);
+  }
+}
+
+// ---------------------------------------------------------------- table view
+function buildTable() {
+  const t = document.getElementById("table"); t.replaceChildren();
+  const hr = el("tr"); ["Source", "Effect", "Target", "Models", "Papers"].forEach(x => hr.append(el("th", null, x)));
+  const head = el("thead"); head.append(hr); const body = el("tbody");
+  E.filter(e => e.on).sort((a, b) => b.nv - a.nv || N[a.s].label.localeCompare(N[b.s].label)).forEach(e => {
+    const tr = el("tr");
+    tr.append(el("td", null, N[e.s].label), el("td", null, MARK[e.sign] + " " + e.rel.join(", ")), el("td", null, N[e.t].label),
+              el("td", "num", String(e.nv)));
+    const td = el("td"); const seen = new Set();
+    e.vis.forEach(it => { if (seen.has(it.p)) return; if (seen.size) td.append(document.createTextNode(", ")); seen.add(it.p); td.append(doiLink(it.paper)); });
+    tr.append(td); body.append(tr);
+  });
+  t.append(head, body);
+}
+document.getElementById("tablebox").addEventListener("toggle", ev => { if (ev.target.open) buildTable(); });
+
+// ---------------------------------------------------------------- controls
+const SHORT = { influenza: "Influenza", tuberculosis: "Tuberculosis", covid19: "COVID-19", sepsis: "Sepsis and trauma",
+                wound_macrophage: "Wound and macrophage", hpa_circadian: "HPA and circadian", immune_signalling: "Immune signalling" };
+A.forEach(a => { a.short = a.short || SHORT[a.key] || a.title; });
+buildModels(); setTab("models");
+(function () {
+  const lab = el("span", "chip"); lab.style.cursor = "default";
+  const sw = swatch("circle", "--shared");
+  lab.append(sw, document.createTextNode("In more than one area")); document.getElementById("areas").append(lab);
+  const sel = document.getElementById("minn"), top = Math.max(...E.map(e => e.n));
+  for (let k = 1; k <= top; k++) { const o = el("option", null, String(k)); o.value = k; sel.append(o); }
+  sel.addEventListener("change", () => { state.minN = +sel.value; refresh(true); });
+  const dl = document.getElementById("nodelist");
+  N.map(n => n.label).sort((a, b) => a.localeCompare(b)).forEach(x => { const o = el("option"); o.value = x; dl.append(o); });
+  const find = document.getElementById("find");
+  const go = () => { const q = find.value.trim().toLowerCase(); if (!q) return;
+    const n = N.find(n => n.on && n.label.toLowerCase() === q) || N.find(n => n.on && n.label.toLowerCase().includes(q));
+    if (n) select({ type: "node", i: n.i }, true); };
+  find.addEventListener("change", go); find.addEventListener("keydown", ev => { if (ev.key === "Enter") go(); });
+  document.getElementById("fit").addEventListener("click", () => { state.moved = false; fit(); });
+  document.getElementById("relayout").addEventListener("click", () => { seed(); settle(420); state.moved = false; fit(); });
+  document.title = DATA.title; document.getElementById("title").textContent = DATA.title;
+  document.getElementById("lead").textContent = DATA.lead;
+})();
+function refresh(relayout) { applyFilters(); if (relayout) { settle(160); if (!state.moved) fit(); } draw(); }
+
+readCss(); applyFilters(); seed(); settle(420);
+new ResizeObserver(resize).observe(stage);
+resize(); fit();
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { readCss(); draw(); });
+</script>
+</body>
+</html>

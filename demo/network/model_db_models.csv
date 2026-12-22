@@ -1,18 +1,18 @@
 ﻿model,doi,disease_area,model_name,model_cards,n_nodes,n_connections,n_connections_also_in_another_model,coverage
-Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection,Three-stage innate immune response to pneumococcal lung infection,smith-2011-pneumococcal-lung-infection,9,17,1,complete
 Canini 2011,10.1128/jvi.01318-10,Influenza and bacterial coinfection,Virus kinetics / symptom dynamics (VKSD) model,canini-2011-influenza-symptoms,7,9,5,complete
+Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection,Three-stage innate immune response to pneumococcal lung infection,smith-2011-pneumococcal-lung-infection,9,17,1,complete
 Smith 2013,10.1371/journal.ppat.1003238,Influenza and bacterial coinfection,Influenza A virus - pneumococcus coinfection model,smith-2013-influenza-pneumococcal-coinfection,6,10,10,complete
-Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection,Two-compartment within-host model of influenza and CD8 T cell memory,zarnitsyna-2016-memory-cd8-t-cells,10,21,3,complete
 Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection,"Influenza and influenza-pneumococcus coinfection models under antiviral, immune and antibiotic therapy",smith-2016-influenza-coinfection-therapy,11,18,10,complete
+Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection,Two-compartment within-host model of influenza and CD8 T cell memory,zarnitsyna-2016-memory-cd8-t-cells,10,21,3,complete
 Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2),DAMP-centered immune network model of SARS-CoV-2 infection,day-2021-covid-19-immune-response,6,13,0,complete
-Reynolds 2006,10.1016/j.jtbi.2006.02.016,"Sepsis, trauma and acute systemic inflammation",Reduced model of the acute inflammatory response,reynolds-2006-acute-inflammation,6,13,10,complete
 Day 2006,10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation",Reduced model of the acute inflammatory response to repeated endotoxin administration,day-2006-repeated-endotoxin,5,10,9,complete
+Reynolds 2006,10.1016/j.jtbi.2006.02.016,"Sepsis, trauma and acute systemic inflammation",Reduced model of the acute inflammatory response,reynolds-2006-acute-inflammation,6,13,10,complete
 Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation","Three-compartment model of trauma and hemorrhagic shock: inflammation, coagulation, bleeding and resuscitation",cannon-2024-trauma-haemorrhage,35,97,0,partial
 Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization,Inflammatory phase of wound healing with estrogen and cortisol,cooper-2015-wound-healing-inflammation,8,21,9,complete
 Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization,Peritonitis model of immune cell influx and M1/M2 macrophage polarization,torres-2019-macrophage-polarization,7,23,8,complete
 Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization,Macrophage M1/M2 polarization by TNF and IL-10: subcellular ODE model and agent-based model,minucci-2024-macrophage-tnf-il10-signalling,35,52,11,complete
-Rao 2017,10.1210/en.2017-00544,HPA axis and circadian regulation,"Light-entrained HPA axis model with glucocorticoid receptor dynamics, sex-specific parameter sets",rao-2017-hpa-sex-differences,11,15,14,complete
 Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation,Two-compartment hepato-HPA-renal model of cortisol production and metabolism with seasonal photoperiods,pierre-2017-hepato-hpa-renal-seasons,33,64,24,complete
+Rao 2017,10.1210/en.2017-00544,HPA axis and circadian regulation,"Light-entrained HPA axis model with glucocorticoid receptor dynamics, sex-specific parameter sets",rao-2017-hpa-sex-differences,11,15,14,complete
 Rao 2018,10.1080/07420528.2018.1498098,HPA axis and circadian regulation,Light-entrained HPA axis model with glucocorticoid receptor dynamics and synthetic glucocorticoid dosing,rao-2018-hpa-chronopharmacology,11,16,15,complete
 Scherholz 2019,10.1080/07420528.2019.1660357,HPA axis and circadian regulation,"Sex-specific, light-entrained rat HPA axis model with synthetic glucocorticoid dosing",scherholz-2019-hpa-sex-chronopharmacology,12,17,17,complete
 Li 2022,10.3389/fendo.2022.960351,HPA axis and circadian regulation,Network of coupled SCN core and shell oscillators entraining the HPA axis,li-2022-scn-network-hpa,27,44,44,complete
