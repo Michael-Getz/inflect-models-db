@@ -1,0 +1,459 @@
+﻿source,target,sign,effect_on_target,relations,n_models,n_papers,papers,dois,disease_areas
+ACTH,Cortisol/corticosterone,+,increases,activates,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+CRH,ACTH,+,increases,activates,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid receptor (cytosolic),Glucocorticoid-receptor complex (cytosolic),flow,becomes,becomes,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid receptor mRNA,Glucocorticoid receptor (cytosolic),+,increases,produces,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (cytosolic),Glucocorticoid-receptor complex (nuclear),flow,becomes,becomes,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear),CRH,-,decreases,inhibits,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear),ACTH,-,decreases,inhibits,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear),Glucocorticoid receptor mRNA,-,decreases,inhibits,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear),Glucocorticoid receptor (cytosolic),flow,becomes,becomes,7,7,Rao 2017; Pierre 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1177/0748730417729929; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Cortisol/corticosterone,Glucocorticoid receptor (cytosolic),-,decreases,binds,6,6,Rao 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Cortisol/corticosterone,Glucocorticoid-receptor complex (cytosolic),+,increases,activates,6,6,Rao 2017; Rao 2018; Scherholz 2019; Li 2022; Li 2023; Li 2024,10.1210/en.2017-00544; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357; 10.3389/fendo.2022.960351; 10.1177/07487304231188541; 10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Infected cells (productive),Virus,+,increases,produces,4,4,Canini 2011; Smith 2013; Zarnitsyna 2016; Smith 2016,10.1128/jvi.01318-10; 10.1371/journal.ppat.1003238; 10.3389/fimmu.2016.00165; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Virus,Target cells (uninfected epithelium),-,decreases,infects,4,4,Canini 2011; Smith 2013; Zarnitsyna 2016; Smith 2016,10.1128/jvi.01318-10; 10.1371/journal.ppat.1003238; 10.3389/fimmu.2016.00165; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Alveolar macrophages,Bacteria,-,decreases,kills,3,3,Smith 2011; Smith 2013; Smith 2016,10.1016/j.jtbi.2011.01.052; 10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Infected cells (eclipse),Infected cells (productive),flow,becomes,becomes,3,3,Canini 2011; Smith 2013; Smith 2016,10.1128/jvi.01318-10; 10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Light,Light effect (transduced light signal),+,increases,activates,3,3,Rao 2017; Rao 2018; Scherholz 2019,10.1210/en.2017-00544; 10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357,HPA axis and circadian regulation
+Target cells (uninfected epithelium),Infected cells (eclipse),flow,becomes,becomes,3,3,Canini 2011; Smith 2013; Smith 2016,10.1128/jvi.01318-10; 10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Anti-inflammatory mediators,Pro-inflammatory response (activated phagocytes),-,decreases,inhibits,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Anti-inflammatory mediators,Tissue damage,-,decreases,inhibits,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Anti-inflammatory mediators,Anti-inflammatory mediators,-,decreases,inhibits,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+AVP,Per/Cry mRNA [SCN shell],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+AVP,CRH,-,decreases,inhibits,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Bacteria,Infected cells (eclipse),-,decreases,kills,2,2,Smith 2013; Smith 2016,10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Bacteria,Infected cells (productive),-,decreases,kills,2,2,Smith 2013; Smith 2016,10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Bacteria,Virus,+,increases,activates,2,2,Smith 2013; Smith 2016,10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Bmal1 mRNA [peripheral tissue],BMAL1 protein [peripheral tissue],+,increases,produces,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+Bmal1 mRNA [SCN core],BMAL1 protein [SCN core],+,increases,produces,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Bmal1 mRNA [SCN shell],BMAL1 protein [SCN shell],+,increases,produces,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [peripheral tissue],BMAL1 protein [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [peripheral tissue],BMAL1/CLOCK [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [SCN core],BMAL1 protein [SCN core],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [SCN core],BMAL1/CLOCK [SCN core],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [SCN shell],BMAL1 protein [SCN shell],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [SCN shell],BMAL1/CLOCK [SCN shell],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein [peripheral tissue],BMAL1 protein (nuclear) [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein [SCN core],BMAL1 protein (nuclear) [SCN core],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1 protein [SCN shell],BMAL1 protein (nuclear) [SCN shell],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1/CLOCK [peripheral tissue],Per/Cry mRNA [peripheral tissue],+,increases,activates,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1/CLOCK [peripheral tissue],BMAL1 protein (nuclear) [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1/CLOCK [SCN core],Per/Cry mRNA [SCN core],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1/CLOCK [SCN core],BMAL1 protein (nuclear) [SCN core],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1/CLOCK [SCN shell],Per/Cry mRNA [SCN shell],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+BMAL1/CLOCK [SCN shell],BMAL1 protein (nuclear) [SCN shell],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Chronic stress,CRH,+,increases,activates,2,2,Rao 2017; Scherholz 2019,10.1210/en.2017-00544; 10.1080/07420528.2019.1660357,HPA axis and circadian regulation
+Glucocorticoid receptor (cytosolic) [peripheral tissue],Glucocorticoid-receptor complex (cytosolic) [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (cytosolic) [peripheral tissue],Glucocorticoid-receptor complex (nuclear) [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear) [peripheral tissue],Glucocorticoid receptor (cytosolic) [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear) [peripheral tissue],Per/Cry mRNA [peripheral tissue],+,increases,activates,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+IkB-alpha (free) [cytoplasm],IkB-alpha:NF-kB complex [cytoplasm],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+IkB-alpha (free) [cytoplasm],NF-kB (free) [cytoplasm],-,decreases,binds,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+IkB-alpha (free) [cytoplasm],IkB-alpha (free) [nucleus],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+IkB-alpha (free) [nucleus],IkB-alpha:NF-kB complex [nucleus],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+IkB-alpha (free) [nucleus],NF-kB (free) [nucleus],-,decreases,binds,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+IkB-alpha mRNA,IkB-alpha (free) [cytoplasm],+,increases,produces,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+IkB-alpha:NF-kB complex [nucleus],IkB-alpha:NF-kB complex [cytoplasm],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+Infected cells (productive),Innate cytokines (lumped),+,increases,produces; activates,2,2,Canini 2011; Zarnitsyna 2016,10.1128/jvi.01318-10; 10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Light,Per/Cry mRNA [SCN core],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Light effect (transduced light signal),CRH,-,decreases,kills,2,2,Rao 2017; Scherholz 2019,10.1210/en.2017-00544; 10.1080/07420528.2019.1660357,HPA axis and circadian regulation
+Local non-specific immune response,Pathogen (generic),-,decreases,kills,2,2,Reynolds 2006; Cooper 2015,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2014.11.008,"Sepsis, trauma and acute systemic inflammation; Wound healing and macrophage polarization"
+Macrophages M1,Pathogen (generic),-,decreases,kills,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Macrophages M1,Macrophages M1,+,increases,activates,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Monocytes,Macrophages M1,flow,becomes,becomes,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (activated),Pathogen (generic),-,decreases,kills,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (activated),Macrophages M1,+,increases,activates,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (activated),Macrophages M1,-,decreases,inhibits,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+NF-kB (free) [cytoplasm],IkB-alpha:NF-kB complex [cytoplasm],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+NF-kB (free) [cytoplasm],NF-kB (free) [nucleus],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+NF-kB (free) [nucleus],IkB-alpha:NF-kB complex [nucleus],flow,becomes,becomes,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+NF-kB (free) [nucleus],IkB-alpha mRNA,+,increases,activates,2,2,Minucci 2024; Hoffmann 2002,10.1371/journal.pone.0270779; 10.1126/science.1071914,Wound healing and macrophage polarization; Immune cell signalling and regulation
+Pathogen (generic),Macrophages M1,+,increases,activates,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Pathogen (generic),Neutrophils (activated),+,increases,activates,2,2,Cooper 2015; Torres 2019,10.1016/j.jtbi.2014.11.008; 10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Per/Cry mRNA [peripheral tissue],PER/CRY protein [peripheral tissue],+,increases,produces,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+Per/Cry mRNA [SCN core],PER/CRY protein [SCN core],+,increases,produces,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Per/Cry mRNA [SCN shell],PER/CRY protein [SCN shell],+,increases,produces,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [peripheral tissue],Per/Cry mRNA [peripheral tissue],-,decreases,inhibits,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [peripheral tissue],PER/CRY protein [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [peripheral tissue],Bmal1 mRNA [peripheral tissue],+,increases,activates,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN core],Per/Cry mRNA [SCN core],-,decreases,inhibits,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN core],PER/CRY protein [SCN core],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN core],Bmal1 mRNA [SCN core],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN shell],Per/Cry mRNA [SCN shell],-,decreases,inhibits,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN shell],PER/CRY protein [SCN shell],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN shell],Bmal1 mRNA [SCN shell],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein [peripheral tissue],PER/CRY protein (nuclear) [peripheral tissue],flow,becomes,becomes,2,2,Pierre 2017; Li 2023,10.1177/0748730417729929; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein [SCN core],PER/CRY protein (nuclear) [SCN core],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein [SCN core],VIP,+,increases,produces,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein [SCN shell],PER/CRY protein (nuclear) [SCN shell],flow,becomes,becomes,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+PER/CRY protein [SCN shell],AVP,+,increases,produces,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Phagocytes (resting),Pro-inflammatory response (activated phagocytes),flow,becomes,becomes,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Photoperiod (day length),SCN neurons [SCN shell],-,decreases,inhibits,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Pro-inflammatory response (activated phagocytes),Pro-inflammatory response (activated phagocytes),+,increases,activates,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Pro-inflammatory response (activated phagocytes),Tissue damage,+,increases,produces,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Pro-inflammatory response (activated phagocytes),Anti-inflammatory mediators,+,increases,produces,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+SCN neurons [SCN core],SCN neurons [SCN core],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+SCN neurons [SCN core],SCN neurons [SCN shell],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+SCN neurons [SCN shell],SCN neurons [SCN shell],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Synthetic glucocorticoid [gastrointestinal tract],Synthetic glucocorticoid [plasma],flow,becomes,becomes,2,2,Rao 2018; Scherholz 2019,10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357,HPA axis and circadian regulation
+Synthetic glucocorticoid [plasma],Glucocorticoid receptor (cytosolic),-,decreases,binds,2,2,Rao 2018; Scherholz 2019,10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357,HPA axis and circadian regulation
+Synthetic glucocorticoid [plasma],Glucocorticoid-receptor complex (cytosolic),+,increases,activates,2,2,Rao 2018; Scherholz 2019,10.1080/07420528.2018.1498098; 10.1080/07420528.2019.1660357,HPA axis and circadian regulation
+Tissue damage,Pro-inflammatory response (activated phagocytes),+,increases,activates,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Tissue damage,Anti-inflammatory mediators,+,increases,activates,2,2,Reynolds 2006; Day 2006,10.1016/j.jtbi.2006.02.016; 10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+VIP,Per/Cry mRNA [SCN core],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+VIP,Per/Cry mRNA [SCN shell],+,increases,activates,2,2,Li 2022; Li 2023,10.3389/fendo.2022.960351; 10.1177/07487304231188541,HPA axis and circadian regulation
+Virus,Bacteria,+,increases,proliferation,2,2,Smith 2013; Smith 2016,10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Virus,Alveolar macrophages,-,decreases,inhibits,2,2,Smith 2013; Smith 2016,10.1371/journal.ppat.1003238; 10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+11beta-HSD1,Cortisol/corticosterone,+,increases,produces,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+11beta-HSD1,Cortisone,-,decreases,kills,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+11beta-HSD1 mRNA,11beta-HSD1,+,increases,produces,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+11beta-HSD2,Cortisol/corticosterone,-,decreases,kills,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+11beta-HSD2,Cortisone,+,increases,produces,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+11beta-HSD2 mRNA,11beta-HSD2,+,increases,produces,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+A20,IKK (active IkB kinase),-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+A20 mRNA,A20,+,increases,produces,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+Acute stressor,CRH,+,increases,activates,1,1,Rao 2017,10.1210/en.2017-00544,HPA axis and circadian regulation
+Adaptive immune response,Infected cells (productive),-,decreases,kills; inhibits,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Adaptive immune response,Innate inflammatory response,-,decreases,inhibits,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Adaptive immune response,Adaptive immune response,+,increases,proliferation,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Alveolar macrophages,Macrophages (activated),flow,becomes,becomes,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Alveolar macrophages,Cell debris,-,decreases,kills,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Ampicillin,Bacteria,-,decreases,kills,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Anti-coagulation factors (active),Pro-coagulation factors (active),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Anti-coagulation factors (inactive),Anti-coagulation factors (active),flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Anti-coagulation factors (inactive),Pro-coagulation factors (active),-,decreases,kills,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Anti-inflammatory therapy,Innate inflammatory response,-,decreases,inhibits,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Antigen,CD4 T cells (Th1),+,increases,activates,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+Antigen,CD4 T cells (precursor),+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+Antigen,"CD4 T cells (Th1, chronic)",+,increases,activates,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+Antigen,"CD4 T cells (Tfh, chronic)",+,increases,activates,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+Antigen (presented by dendritic cells),CD8 T cells (effector),+,increases,proliferation,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Antigen (presented by dendritic cells),CD8 T cells (memory),-,decreases,inhibits,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Antiviral (hypothetical alternative target),Infected cells (eclipse),-,decreases,inhibits,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Antiviral (hypothetical alternative target),Infected cells (productive),-,decreases,inhibits; kills,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Antiviral (hypothetical alternative target),Virus,-,decreases,kills,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+ATF4,Per/Cry mRNA [SCN],+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Bacteria,Target cells (uninfected epithelium),-,decreases,infects,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Bacteria,Macrophages (activated),+,increases,activates,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Bacteria,Neutrophils,-,decreases,kills,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+"Barrier cells, lung-blood (activated)",Monocytes (activated),+,increases,recruits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",Neutrophils (activated),+,increases,recruits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",IL-1,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",IL-6,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",IL-10,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",Inducible nitric oxide synthase (iNOS),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",Nitric oxide,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (activated)",Oxygen saturation,-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, lung-blood (resting)","Barrier cells, lung-blood (activated)",flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",Monocytes (activated),+,increases,recruits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",Neutrophils (activated),+,increases,recruits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",IL-1,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",IL-6,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",IL-10,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",Inducible nitric oxide synthase (iNOS),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (activated)",Nitric oxide,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Barrier cells, tissue-blood (resting)","Barrier cells, tissue-blood (activated)",flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Blood pressure,Blood volume,-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Blood pressure,Tissue damage,-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Blood volume,Blood pressure,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Bmal1 mRNA [SCN],BMAL1 protein [SCN],+,increases,produces,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [peripheral tissue],Proinflammatory cytokine mRNA,-,decreases,inhibits,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [SCN],BMAL1 protein [SCN],flow,becomes,becomes,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+BMAL1 protein (nuclear) [SCN],BMAL1/CLOCK [SCN],flow,becomes,becomes,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+BMAL1 protein [SCN],BMAL1 protein (nuclear) [SCN],flow,becomes,becomes,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+BMAL1/CLOCK [peripheral tissue],Per/Cry mRNA [peripheral tissue],-,decreases,inhibits,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+BMAL1/CLOCK [peripheral tissue],11beta-HSD1 mRNA,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+BMAL1/CLOCK [SCN],Per/Cry mRNA [SCN],+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+BMAL1/CLOCK [SCN],BMAL1 protein (nuclear) [SCN],flow,becomes,becomes,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+"CD4 T cells (effector, generic)","CD4 T cells (effector, generic)",+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+"CD4 T cells (effector, generic)",IL-2,-,decreases,kills,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+"CD4 T cells (effector, generic)",IL-2,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (naive),CD4 T cells (precursor),flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (naive),IL-2,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (precursor),CD4 T cells (precursor),+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (precursor),CD4 T cells (Th1),flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (precursor),CD4 T cells (Tfh),flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (precursor),IL-2,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (precursor),"CD4 T cells (effector, generic)",flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Tfh),IL-2,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Tfh),IL-2,-,decreases,kills,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Tfh),"CD4 T cells (Tfh, memory)",flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Tfh),"CD4 T cells (Tfh, chronic)",flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Th1),IL-10,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Th1),IL-2,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Th1),IL-2,-,decreases,kills,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Th1),"CD4 T cells (Th1, memory)",flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD4 T cells (Th1),"CD4 T cells (Th1, chronic)",flow,becomes,becomes,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+"CD4 T cells (Th1, chronic)",IL-10,+,increases,produces,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+CD8 T cells (effector),CD8 T cells (effector),+,increases,proliferation,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (effector),CD8 T cells (memory),flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (effector),CD8 T cells (tissue-resident),flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (effector),"CD8 T cells (tissue-resident, activated)",flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (memory),CD8 T cells (precursor),flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (precursor),CD8 T cells (effector),flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (tissue-resident),Infected cells (productive),-,decreases,kills,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+CD8 T cells (tissue-resident),"CD8 T cells (tissue-resident, activated)",flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+"CD8 T cells (tissue-resident, activated)",Infected cells (productive),-,decreases,kills,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+"CD8 T cells (tissue-resident, activated)",CD8 T cells (tissue-resident),flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Cell debris,Alveolar macrophages,-,decreases,inhibits,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Clindamycin,Bacteria,-,decreases,inhibits; kills,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Clot,Blood volume,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Cortisol/corticosterone,Macrophages M1,-,decreases,inhibits,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Cortisol/corticosterone,Neutrophils (activated),-,decreases,inhibits,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Cortisol/corticosterone,Cortisone,flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,"Cortisol/corticosterone [central, delayed]",flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Mineralocorticoid receptor (cytosolic),+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Mineralocorticoid receptor (cytosolic),-,decreases,binds,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Mineralocorticoid-receptor complex (cytosolic),+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Glucocorticoid receptor (cytosolic) [peripheral tissue],+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Glucocorticoid receptor (cytosolic) [peripheral tissue],-,decreases,binds,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Glucocorticoid-receptor complex (cytosolic) [peripheral tissue],+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone,Cortisol/corticosterone [peripheral tissue],flow,becomes,becomes,1,1,Li 2023,10.1177/07487304231188541,HPA axis and circadian regulation
+Cortisol/corticosterone,SCN neurotransmitter (lumped VIP/AVP),+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+"Cortisol/corticosterone [central, delayed]",Glucocorticoid receptor (cytosolic),-,decreases,binds,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+"Cortisol/corticosterone [central, delayed]",Glucocorticoid-receptor complex (cytosolic),+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cortisol/corticosterone [peripheral tissue],Glucocorticoid receptor (cytosolic) [peripheral tissue],+,increases,activates,1,1,Li 2023,10.1177/07487304231188541,HPA axis and circadian regulation
+Cortisol/corticosterone [peripheral tissue],Glucocorticoid receptor (cytosolic) [peripheral tissue],-,decreases,binds,1,1,Li 2023,10.1177/07487304231188541,HPA axis and circadian regulation
+Cortisol/corticosterone [peripheral tissue],Glucocorticoid-receptor complex (cytosolic) [peripheral tissue],+,increases,activates,1,1,Li 2023,10.1177/07487304231188541,HPA axis and circadian regulation
+Cortisone,Cortisol/corticosterone,flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cytokine receptor,Cytokine-receptor complex,flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cytokine receptor mRNA,Cytokine receptor,+,increases,produces,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Cytokine-receptor complex,Proinflammatory cytokine mRNA,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+DAMPs,"Barrier cells, tissue-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+eIF2-alpha (phosphorylated),ATF4,+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Endothelial nitric oxide synthase (eNOS),Nitric oxide,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Endotoxin (LPS),Pro-inflammatory response (activated phagocytes),+,increases,activates,1,1,Day 2006,10.1016/j.jtbi.2006.02.015,"Sepsis, trauma and acute systemic inflammation"
+Endotoxin (LPS),Endothelial nitric oxide synthase (eNOS),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Epithelial cells (bacteria attached),"Pro-inflammatory cytokines (IL-1 and TNF, lumped)",+,increases,produces,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Epithelial cells (bacteria attached),Cell debris,flow,becomes,becomes,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Estrogen,Neutrophils (activated),-,decreases,inhibits,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Estrogen,Neutrophils (activated),+,increases,activates,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Estrogen,Macrophages M1,+,increases,activates,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Estrogen,Macrophages M1,-,decreases,inhibits,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+GCN2 (active),eIF2-alpha (phosphorylated),+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear) [peripheral tissue],Proinflammatory cytokine mRNA,-,decreases,inhibits,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear) [peripheral tissue],11beta-HSD1 mRNA,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Glucocorticoid-receptor complex (nuclear) [peripheral tissue],11beta-HSD2 mRNA,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+GM-CSF,Alveolar macrophages,+,increases,activates,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+IkB-alpha (free) [nucleus],IkB-alpha (free) [cytoplasm],flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IkB-alpha:NF-kB complex [cytoplasm],IKK-IkBa-NF-kB complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IkB-alpha:NF-kB complex [cytoplasm],NF-kB (free) [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta (free) [cytoplasm],NF-kB (free) [cytoplasm],-,decreases,binds,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta (free) [cytoplasm],IkB-beta:NF-kB complex [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta (free) [cytoplasm],IkB-beta (free) [nucleus],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta (free) [nucleus],NF-kB (free) [nucleus],-,decreases,binds,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta (free) [nucleus],IkB-beta:NF-kB complex [nucleus],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta mRNA,IkB-beta (free) [cytoplasm],+,increases,produces,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta:NF-kB complex [cytoplasm],NF-kB (free) [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-beta:NF-kB complex [nucleus],IkB-beta:NF-kB complex [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon (free) [cytoplasm],NF-kB (free) [cytoplasm],-,decreases,binds,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon (free) [cytoplasm],IkB-epsilon:NF-kB complex [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon (free) [cytoplasm],IkB-epsilon (free) [nucleus],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon (free) [nucleus],NF-kB (free) [nucleus],-,decreases,binds,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon (free) [nucleus],IkB-epsilon:NF-kB complex [nucleus],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon mRNA,IkB-epsilon (free) [cytoplasm],+,increases,produces,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon:NF-kB complex [cytoplasm],NF-kB (free) [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IkB-epsilon:NF-kB complex [nucleus],IkB-epsilon:NF-kB complex [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (active IkB kinase),IKK (inactive),flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IKK (active IkB kinase),IKK-IkBa-NF-kB complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IKK (active IkB kinase),IkB-alpha (free) [cytoplasm],-,decreases,kills,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (active IkB kinase),IkB-alpha:NF-kB complex [cytoplasm],-,decreases,kills,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (active IkB kinase),IkB-beta (free) [cytoplasm],-,decreases,kills,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (active IkB kinase),IkB-beta:NF-kB complex [cytoplasm],-,decreases,kills,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (active IkB kinase),IkB-epsilon (free) [cytoplasm],-,decreases,kills,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (active IkB kinase),IkB-epsilon:NF-kB complex [cytoplasm],-,decreases,kills,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+IKK (neutral),IKK (active IkB kinase),flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IKK-IkBa-NF-kB complex,NF-kB (free) [cytoplasm],flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IKK-IkBa-NF-kB complex,IKK (neutral),flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IKK-IkBa-NF-kB complex,IkBa (phosphorylated),flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-1,Monocytes (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-1,Neutrophils (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-1,"Barrier cells, lung-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-1,"Barrier cells, tissue-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-10,Monocytes (activated),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-10,Neutrophils (activated),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-10,"Barrier cells, lung-blood (activated)",-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-10,"Barrier cells, tissue-blood (activated)",-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-10,Inducible nitric oxide synthase (iNOS),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-10,IL-10-receptor complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10,CD4 T cells (Tfh),+,increases,activates,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+IL-10,CD4 T cells (precursor),-,decreases,inhibits,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+IL-10 (intracellular),IL-10,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10 mRNA,IL-10 (intracellular),+,increases,produces,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10 receptor (free),IL-10-receptor complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10-receptor complex,IKK (active IkB kinase),-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10-receptor complex,IKK-IkBa-NF-kB complex,-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10-receptor complex,NF-kB (free) [nucleus],-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10-receptor complex,IL-10-receptor-JAK1-Tyk2 complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-10-receptor-JAK1-Tyk2 complex,"STAT3 (active, cytosol)",+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+IL-2,CD4 T cells (precursor),+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+IL-2,"CD4 T cells (effector, generic)",+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+IL-6,Monocytes (activated),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-6,Neutrophils (activated),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-6,"Barrier cells, lung-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-6,"Barrier cells, tissue-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-6,Pro-coagulation factors (active),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+IL-6,Tissue damage,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Inducible nitric oxide synthase (iNOS),Nitric oxide,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Infected cells (productive),Infected cells (productive),+,increases,proliferation,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Infected cells (productive),Tissue damage,+,increases,activates,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Infected cells (productive),Adaptive immune response,+,increases,proliferation,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Innate cytokines (lumped),Virus,-,decreases,inhibits,1,1,Canini 2011,10.1128/jvi.01318-10,Influenza and bacterial coinfection
+Innate cytokines (lumped),NK cells,+,increases,activates,1,1,Canini 2011,10.1128/jvi.01318-10,Influenza and bacterial coinfection
+Innate cytokines (lumped),Systemic symptoms,+,increases,activates,1,1,Canini 2011,10.1128/jvi.01318-10,Influenza and bacterial coinfection
+Innate cytokines (lumped),Target cells (uninfected epithelium),-,decreases,inhibits,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Innate cytokines (lumped),CD8 T cells (tissue-resident),+,increases,recruits,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Innate cytokines (lumped),"CD8 T cells (tissue-resident, activated)",+,increases,recruits,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Innate inflammatory response,Tissue damage,+,increases,activates,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Innate inflammatory response,Innate inflammatory response,+,increases,activates,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Innate inflammatory response,Adaptive immune response,+,increases,activates,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Innate inflammatory response,Adaptive immune response,-,decreases,inhibits,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Intravenous fluid,Blood volume,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+JAK1,IL-10-receptor-JAK1-Tyk2 complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+Light,CRH,-,decreases,kills,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Light,Per/Cry mRNA [SCN],+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Light effect (transduced light signal),CRH,+,increases,activates,1,1,Rao 2018,10.1080/07420528.2018.1498098,HPA axis and circadian regulation
+Macrophages (activated),"Pro-inflammatory cytokines (IL-1 and TNF, lumped)",+,increases,produces,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Macrophages (monocyte-derived),Bacteria,-,decreases,kills,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Macrophages M1,Wound debris,-,decreases,kills,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Macrophages M1,Neutrophils (activated),-,decreases,kills,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Macrophages M1,Macrophages M2,flow,becomes,becomes,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Macrophages M1,Neutrophils (apoptotic),-,decreases,kills,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Macrophages M2,Macrophages M2,+,increases,activates,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Macrophages M2,Macrophages M1,flow,becomes,becomes,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Macrophages M2,Neutrophils (apoptotic),-,decreases,kills,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Macrophages M2,Pathogen (generic),-,decreases,kills,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Mechanical ventilation,Oxygen saturation,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Mineralocorticoid receptor (cytosolic),Mineralocorticoid-receptor complex (cytosolic),flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Mineralocorticoid-receptor complex (cytosolic),Mineralocorticoid-receptor complex (nuclear),flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Mineralocorticoid-receptor complex (nuclear),Mineralocorticoid receptor (cytosolic),flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Mineralocorticoid-receptor complex (nuclear),Cytokine receptor mRNA,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Monocytes,Macrophages M2,flow,becomes,becomes,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Monocytes (activated),TNF,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Monocytes (activated),IL-1,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Monocytes (activated),IL-6,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Monocytes (activated),IL-10,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Monocytes (activated),Inducible nitric oxide synthase (iNOS),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Monocytes (activated),Nitric oxide,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Monocytes (resting),Monocytes (activated),flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Myc,CD4 T cells (precursor),+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+Myc,"CD4 T cells (effector, generic)",+,increases,proliferation,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+Neuraminidase inhibitor (oseltamivir),Virus,-,decreases,inhibits,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Neuraminidase inhibitor (oseltamivir),Target cells (uninfected epithelium),-,decreases,inhibits,1,1,Smith 2016,10.1007/s10928-016-9494-9,Influenza and bacterial coinfection
+Neutrophils,Bacteria,-,decreases,kills,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Neutrophils,"Pro-inflammatory cytokines (IL-1 and TNF, lumped)",-,decreases,inhibits,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Neutrophils,Cell debris,flow,becomes,becomes,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Neutrophils,Macrophages (monocyte-derived),+,increases,recruits,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Neutrophils (activated),TNF,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Neutrophils (activated),IL-1,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Neutrophils (activated),IL-6,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Neutrophils (activated),IL-10,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Neutrophils (activated),Inducible nitric oxide synthase (iNOS),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Neutrophils (activated),Nitric oxide,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Neutrophils (activated),Wound debris,-,decreases,kills,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Neutrophils (activated),Wound debris,flow,becomes,becomes,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Neutrophils (activated),Neutrophils (apoptotic),flow,becomes,becomes,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (activated),Neutrophils (apoptotic),-,decreases,kills,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (activated),Macrophages M2,-,decreases,inhibits,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (apoptotic),Macrophages M1,+,increases,activates,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (apoptotic),Macrophages M2,+,increases,activates,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (apoptotic),Neutrophils (activated),+,increases,activates,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Neutrophils (resting),Neutrophils (activated),flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+NF-kB (free) [cytoplasm],IkB-beta:NF-kB complex [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+NF-kB (free) [cytoplasm],IkB-epsilon:NF-kB complex [cytoplasm],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+NF-kB (free) [nucleus],TNF mRNA,+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+NF-kB (free) [nucleus],A20 mRNA,+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+NF-kB (free) [nucleus],IL-10 mRNA,+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+NF-kB (free) [nucleus],IkB-beta:NF-kB complex [nucleus],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+NF-kB (free) [nucleus],IkB-epsilon:NF-kB complex [nucleus],flow,becomes,becomes,1,1,Hoffmann 2002,10.1126/science.1071914,Immune cell signalling and regulation
+Nitric oxide,Inducible nitric oxide synthase (iNOS),-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Nitric oxide,Blood pressure,-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+NK cells,Infected cells (productive),-,decreases,kills,1,1,Canini 2011,10.1128/jvi.01318-10,Influenza and bacterial coinfection
+Nutrient broth,Pathogen (generic),+,increases,proliferation,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Oxygen saturation,Tissue damage,-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pathogen (generic),Local non-specific immune response,-,decreases,kills,1,1,Reynolds 2006,10.1016/j.jtbi.2006.02.016,"Sepsis, trauma and acute systemic inflammation"
+Pathogen (generic),Pro-inflammatory response (activated phagocytes),+,increases,activates,1,1,Reynolds 2006,10.1016/j.jtbi.2006.02.016,"Sepsis, trauma and acute systemic inflammation"
+Pathogen (generic),Nutrient broth,-,decreases,kills,1,1,Torres 2019,10.1371/journal.pcbi.1007172,Wound healing and macrophage polarization
+Per/Cry mRNA [SCN],PER/CRY protein [SCN],+,increases,produces,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN],Per/Cry mRNA [SCN],-,decreases,inhibits,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN],PER/CRY protein [SCN],flow,becomes,becomes,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+PER/CRY protein (nuclear) [SCN],Bmal1 mRNA [SCN],+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+PER/CRY protein [SCN],PER/CRY protein (nuclear) [SCN],flow,becomes,becomes,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+PER/CRY protein [SCN],SCN neurotransmitter (lumped VIP/AVP),+,increases,produces,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Physiological stress (essential amino acid deficiency),CRH,+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+Plasma infusion,Blood volume,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Plasma infusion,Pro-coagulation factors (inactive),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Plasma infusion,Anti-coagulation factors (inactive),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Plasma infusion,Anti-coagulation factors (active),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Platelet transfusion,Blood volume,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Platelet transfusion,Pro-coagulation factors (inactive),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Platelet transfusion,Anti-coagulation factors (inactive),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Platelet transfusion,Anti-coagulation factors (active),+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Platelet transfusion,Platelets,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Platelets,Clot,flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),Monocytes (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),Neutrophils (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),"Barrier cells, lung-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),"Barrier cells, tissue-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),Anti-coagulation factors (active),-,decreases,kills,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),Anti-coagulation factors (active),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (active),Clot,flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Pro-coagulation factors (inactive),Pro-coagulation factors (active),flow,becomes,becomes,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+"Pro-inflammatory cytokines (IL-1 and TNF, lumped)",Neutrophils,+,increases,recruits,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Pro-inflammatory response (activated phagocytes),Pathogen (generic),-,decreases,kills,1,1,Reynolds 2006,10.1016/j.jtbi.2006.02.016,"Sepsis, trauma and acute systemic inflammation"
+Proinflammatory cytokine mRNA,Proinflammatory cytokines (lumped) [periphery],+,increases,produces,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [central (hypothalamus and pituitary)],ACTH,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],Cortisol/corticosterone,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],Proinflammatory cytokines (lumped) [central (hypothalamus and pituitary)],flow,becomes,becomes,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],Per/Cry mRNA [peripheral tissue],+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],Cytokine receptor,-,decreases,binds,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],Cytokine-receptor complex,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],11beta-HSD1 mRNA,+,increases,activates,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Proinflammatory cytokines (lumped) [periphery],11beta-HSD2 mRNA,-,decreases,inhibits,1,1,Pierre 2017,10.1177/0748730417729929,HPA axis and circadian regulation
+Red blood cell transfusion,Blood volume,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Red blood cell transfusion,Red blood cells,+,increases,produces,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Red blood cells,Clot,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Regulatory T cells,IL-2,-,decreases,kills,1,1,Burt 2023,10.1126/sciadv.adg7668,Immune cell signalling and regulation
+SCN neurons,SCN neurons,+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+SCN neurotransmitter (lumped VIP/AVP),GCN2 (active),+,increases,activates,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+SCN neurotransmitter (lumped VIP/AVP),CRH,-,decreases,inhibits,1,1,Li 2024,10.1152/physiolgenomics.00030.2024,HPA axis and circadian regulation
+SOCS1,"STAT3 (active, cytosol)",-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+SOCS1 mRNA,SOCS1,+,increases,produces,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+SOCS3,TNF mRNA,-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+SOCS3,"STAT3 (active, cytosol)",-,decreases,inhibits,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+SOCS3 mRNA,SOCS3,+,increases,produces,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (active, cytosol)","STAT3 (active, nucleus)",flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (active, nucleus)",IL-10 mRNA,+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (active, nucleus)","STAT3 (inactive, nucleus)",flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (active, nucleus)",SOCS1 mRNA,+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (active, nucleus)",SOCS3 mRNA,+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (inactive, cytosol)","STAT3 (active, cytosol)",flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+"STAT3 (inactive, nucleus)","STAT3 (inactive, cytosol)",flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+Target cells (uninfected epithelium),Epithelial cells (bacteria attached),flow,becomes,becomes,1,1,Smith 2011,10.1016/j.jtbi.2011.01.052,Influenza and bacterial coinfection
+Target cells (uninfected epithelium),Infected cells (productive),flow,becomes,becomes,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Tissue damage,Innate inflammatory response,+,increases,activates,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+TNF,Monocytes (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+TNF,Neutrophils (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+TNF,"Barrier cells, lung-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+TNF,"Barrier cells, tissue-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+TNF,TNF (receptor-bound),flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+TNF (intracellular),TNF,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+TNF (receptor-bound),IKK (active IkB kinase),+,increases,activates,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+TNF mRNA,TNF (intracellular),+,increases,produces,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+TNF receptor (free),TNF (receptor-bound),flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+Trauma (injury severity),Monocytes (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),Neutrophils (activated),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),"Barrier cells, lung-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),"Barrier cells, tissue-blood (activated)",+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),Blood volume,-,decreases,inhibits,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),Pro-coagulation factors (active),+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),Clot,-,decreases,kills,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),Platelets,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Trauma (injury severity),Tissue damage,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Tyk2,IL-10-receptor-JAK1-Tyk2 complex,flow,becomes,becomes,1,1,Minucci 2024,10.1371/journal.pone.0270779,Wound healing and macrophage polarization
+Vaccine adjuvant,Innate inflammatory response,+,increases,activates,1,1,Day 2021,10.3389/fimmu.2021.754127,COVID-19 (SARS-CoV-2)
+Vasopressor,Blood pressure,+,increases,activates,1,1,Cannon 2024,10.1038/s43856-024-00535-6,"Sepsis, trauma and acute systemic inflammation"
+Virus,Antigen (presented by dendritic cells),+,increases,produces,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Virus,"CD8 T cells (tissue-resident, activated)",+,increases,activates,1,1,Zarnitsyna 2016,10.3389/fimmu.2016.00165,Influenza and bacterial coinfection
+Wound debris,Macrophages M1,+,increases,activates,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
+Wound debris,Neutrophils (activated),+,increases,activates,1,1,Cooper 2015,10.1016/j.jtbi.2014.11.008,Wound healing and macrophage polarization
